@@ -156,6 +156,27 @@ https://tvfuego.cdn.rcs.net.ar/HGxWMSZtXcn2A3b9zrDfUL/k5ponh1vs9tpet3c1mbh000008
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 https://ushuaia-vision.cdn.rcs.net.ar/g48EaXkDY2tZP6qmpzKjFQ/ogyv7712m4k7000000810xsk8utl0vak/output.mpd
 
+#EXTINF:-1 tvg-id="mov-TNTSPORTSPREMIUM.ar" tvg-name="mov-TNTSPORTS.ar" tvg-logo="https://geo.edge.pontiscloud.com:9002/images/119/CH_LOGO/800/542/0/0/27256579073984.png" group-title="" tvg-chno="803" type="channel",TNT SPORTS PREMIUM
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=302c2d57aa5c444f86d427508c1c6714:0be2509f8befc2399b9fb7f236b63c7d
+https://ciades.providers.com.ar/TNT_SPORTS/index.mpd?token=-52dxpjSqYPHDIPdOfY4VnYe_hKZzE18NUuk5MGEWQA&dvr_window_length=60
+
+#EXTINF:-1 tvg-id="mov-ESPNPREMIUM.ar" tvg-name="mov-ESPNPREMIUM.ar" tvg-logo="https://geo.edge.pontiscloud.com:9002/images/120/CH_LOGO/800/542/0/0/50191211073985.png" group-title="" tvg-chno="807" type="channel",ESPN PREMIUM
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=00e08f97d3104d8ba550414f41b48761:ed9c6e30925d4efe6c7374b764c67ec4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/127.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://generadordelinks.edgeone.app/
+https://ciades.providers.com.ar/ESPNPREMIUM/index.mpd?token=-52dxpjSqYPHDIPdOfY4VnYe_hKZzE18NUuk5MGEWQA&dvr_window_length=60
+
+#EXTINF:-1 tvg-id="FOX Sports Premium.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/espn-premium-ar.png?raw=true" group-title="Pack Fútbol Argentino", ESPN Premium FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+http://200.219.40.1:8000/play/a078/index.m3u8
+
+#EXTINF:-1 tvg-id="TNT Sports.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/tnt-sports-ar.png?raw=true" group-title="Pack Fútbol Argentino", TNT Sports Premium FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+http://200.219.40.1:8000/play/a0bc/index.m3u8
+
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=0b1e6825350fa1bc0032f8f36287e006:11fc540a4539d18f91cd403a5ed42284
 #KODIPROP:inputstream.adaptive.stream_headers=referer=https://portal.app.flow.com.ar
@@ -346,70 +367,6 @@ https://edge-live02-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.ey
 #KODIPROP:inputstream.adaptive.license_key=02c5f46dec4c3feadde6f5b0b0c6e9b6:89186f8c250f8291b4211ac1b2bdc103
 #EXTINF:-1 ch-number="11" tvg-id="Flow Sports 2.ar" tvg-logo="https://static.flow.com.ar/images/673/CH_LOGO/500/500/0/0/81153935071360.png" group-title="Deportes", Flow Sports 2
 https://edge-live02-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2NjYwODA4Iiwic2lwIjoiMTg2LjIyLjcyLjMwIiwicGF0aCI6Ii9saXZlL2M2ZWRzL0NOTl9lbl9Fc3Bhbm9sL1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiJmMmMzZjA2NmVjMzcxN2Q0Iiwic2Vzc2lvbl9pZCI6IjcwNmY4ZDQzNzg2Mjk4ZTM2MjU5MmFkNjAyZWU2ZGJkLTE3OTY0ODgwMDgtNDg5IiwiY2xpZW50X2lkIjoiZmxvdzo5OTk5MDAwMDE3OTA0MTctLWZsb3c6OTk5OTAwMDAxNzkwNDE3OlA6SzdJTTBybjdTYlNldUM3cms1UFBEZyIsImRldmljZV9pZCI6IjcwNmY4ZDQzNzg2Mjk4ZTM2MjU5MmFkNjAyZWU2ZGJkIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzE4MS4xMi4zNi4xNTAiLCJhdWQiOiIzNDEiLCJzb3VyY2VzIjpbODUsMTQ0LDIxMCw4Niw4OF19.AFQT1h7LA7VGiFeuuemmV3Bv6XiqFOE5csAufyafO720epk0E2cV1ZC0uvislyr_cPz_OBYnt2K60MwQMXMVVg==/live/c6eds/Eventos_2_HD/SA_Live_dash_enc/Eventos_2_HD.mpd|Origin=https://portal.app.flow.com.ar&Referer=https://portal.app.flow.com.ar/ 
-
-LPF Play
-
-#EXTINF:-1 group-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgZ6wFKZpX50YgvcWVcljC7HWaRdFg7uSb8w&s"
-
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgZ6wFKZpX50YgvcWVcljC7HWaRdFg7uSb8w&s" group-title="LPF Play", LPF Play
-#EXTVLCOPT:http-referrer=https://www.lpfplay.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
-https://emitiendoenvivo.com:443/lpf/1.m3u8
-
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgZ6wFKZpX50YgvcWVcljC7HWaRdFg7uSb8w&s" group-title="LPF Play", LPF Play 1
-#EXTVLCOPT:http-referrer=https://www.lpfplay.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
-https://emitiendoenvivo.com:443/lpf/2.m3u8
-
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgZ6wFKZpX50YgvcWVcljC7HWaRdFg7uSb8w&s" group-title="LPF Play", LPF Play 2
-#EXTVLCOPT:http-referrer=https://www.lpfplay.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
-https://emitiendoenvivo.com:443/lpf/3.m3u8
-
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgZ6wFKZpX50YgvcWVcljC7HWaRdFg7uSb8w&s" group-title="LPF Play", LPF Play 3
-#EXTVLCOPT:http-referrer=https://www.lpfplay.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
-https://emitiendoenvivo.com:443/lpf/4.m3u8
-
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgZ6wFKZpX50YgvcWVcljC7HWaRdFg7uSb8w&s" group-title="LPF Play", LPF Play 4
-#EXTVLCOPT:http-referrer=https://www.lpfplay.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
-https://emitiendoenvivo.com:443/lpf/5.m3u8
-
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgZ6wFKZpX50YgvcWVcljC7HWaRdFg7uSb8w&s" group-title="LPF Play", LPF Play 5
-#EXTVLCOPT:http-referrer=https://www.lpfplay.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
-https://emitiendoenvivo.com:443/lpf/6.m3u8
-
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgZ6wFKZpX50YgvcWVcljC7HWaRdFg7uSb8w&s" group-title="LPF Play", LPF Play 6
-#EXTVLCOPT:http-referrer=https://www.lpfplay.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
-https://emitiendoenvivo.com:443/lpf/7.m3u8
-
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgZ6wFKZpX50YgvcWVcljC7HWaRdFg7uSb8w&s" group-title="LPF Play", LPF Play 7
-#EXTVLCOPT:http-referrer=https://www.lpfplay.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
-https://emitiendoenvivo.com:443/lpf/8.m3u8
-
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgZ6wFKZpX50YgvcWVcljC7HWaRdFg7uSb8w&s" group-title="LPF Play", LPF Play 8
-#EXTVLCOPT:http-referrer=https://www.lpfplay.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
-https://emitiendoenvivo.com:443/lpf/9.m3u8
-
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgZ6wFKZpX50YgvcWVcljC7HWaRdFg7uSb8w&s" group-title="LPF Play", LPF Play 9
-#EXTVLCOPT:http-referrer=https://www.lpfplay.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
-https://emitiendoenvivo.com:443/lpf/10.m3u8
-
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgZ6wFKZpX50YgvcWVcljC7HWaRdFg7uSb8w&s" group-title="LPF Play", LPF Play 10
-#EXTVLCOPT:http-referrer=https://www.lpfplay.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
-https://emitiendoenvivo.com:443/lpf/11.m3u8
-
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgZ6wFKZpX50YgvcWVcljC7HWaRdFg7uSb8w&s" group-title="LPF Play", LPF Play 11
-#EXTVLCOPT:http-referrer=https://www.lpfplay.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36
-https://emitiendoenvivo.com:443/lpf/12.m3u8
 
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=b059cdbfc787a32f57fbcb6e52dbc0a0:50648d7806624eb8d53fb2aecc8b1af1
